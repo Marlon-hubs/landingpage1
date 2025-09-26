@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Portal</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <div class="idol">
+  <img src="mar.jpg" alt="Website Logo" class="logo">
+</div>
+
+
+</head>
+<body>
+  <!-- Header -->
+  <div class="header">
+    <div class="container">
+      <!-- Profile Header -->
+      <div class="header-left">
+        <span style="font-size: 24px; vertical-align: middle; margin-left: 10px;">
+          My Profile 
+          <i class="fa-solid fa-circle-user" style="color: green;" title="Online"></i>
+        </span>
+      </div>
+      <!-- Hamburger Button -->
+      <div class="hamburger" id="hamburger-btn" aria-label="Open navigation" tabindex="0">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#program">Program Use</a></li>
+        <li><a href="#My location">Location</a></li>
+        <li><a href="#inquire">Inquire</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <!-- Space for header overlap -->
+  <div style="height: 130px;"></div>
+  <!-- Profile Sections -->
+  <div class="profile-sections">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hello Everyone, I'm Marlon T. Rodin, 33 years old.</p>
+    </section>
+    <section id="hobbies">
+      <h2>Hobbies</h2>
+      <ul>
+        <li>Singing</li>
+        <li>Drawing</li>
+        <li>Hiking</li>
+        <li>Cooking</li>
+      </ul>
+    </section>
+    <section id="program">
+      <h2>Program Use</h2>
+      <p>I use Java, Python, C++, and Bisaya.</p>
+      <p><strong>Programming Languages Used:</strong></p>
+      <ul>
+        <li>Java</li>
+        <li>Python</li>
+        <li>C++</li>
+        <li>Bisaya</li>
+      </ul>
+    </section>
+    <section id="inquire">
+      <h2>Inquire</h2>
+      <form>
+        <input type="text" id="name" name="name" placeholder="Name" required><br>
+        <input type="email" id="email" name="email" placeholder="Email" required><br>
+        <textarea id="question" name="question" rows="4" placeholder="Type your question here..." required></textarea><br>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </div>
+  <!-- Google Map Section -->
+  <section id="My location">
+    <h1>My Location</h1>
+    <div class="embed-map-fixed">
+      <div class="embed-map-container">
+        <iframe class="embed-map-frame" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"
+          src="https://maps.google.com/maps?width=600&height=400&hl=en&q=holy%20child%20central%20colleges&t=&z=14&ie=UTF8&iwloc=B&output=embed">
+        </iframe>
+      </div>
+    </div>
+  </section>
+  <!-- Footer Contact Section -->
+  <footer id="contact">
+    <h2>Contact</h2>
+    <p>Email: marlonrodin@gmail.com</p>
+    <p>Phone: 09664402840</p>
+  </footer>
+  <script>
+    const hamburger = document.getElementById('hamburger-btn');
+    const navLinks = document.getElementById('nav-links');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      hamburger.classList.toggle('active');
+    });
+    // Optional: close nav on link click (for mobile)
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        hamburger.classList.remove('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
+
+
